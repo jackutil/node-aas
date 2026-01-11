@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Node AAS Service.iml" filepath="$PROJECT_DIR$/Node AAS Service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/edge-node-headless/edge-node-headless.iml" filepath="$PROJECT_DIR$/edge-node-headless/edge-node-headless.iml" />
+    </modules>
+  </component>
+</project>
